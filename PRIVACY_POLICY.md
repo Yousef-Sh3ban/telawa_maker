@@ -1,0 +1,59 @@
+# سياسة الخصوصية — صانع التلاوة (Recitation Maker)
+
+**آخر تحديث:** 4 ديسمبر 2026  
+**اسم التطبيق:** صانع التلاوة (Recitation Maker)  
+**معرّف الحزمة (Package ID):** `com.recitationmaker.recitation_maker`
+
+---
+
+## النسخة العربية
+
+### 1. نظرة عامة
+يحترم تطبيق **صانع التلاوة** خصوصيتك بشكل كامل. يعمل التطبيق **دون اتصال بالإنترنت بنسبة 100% (Offline-First)** وتتم جميع عمليات تعديل الصوت وتنسيق الآيات وتصيير الفيديو محلياً على جهازك فقط.
+
+### 2. جمع البيانات ومشاركتها
+- **لا توجد حسابات مستخدمين:** لا يطلب التطبيق تسجيل دخول أو إنشاء حساب.
+- **لا تحليلات ولا تتبع:** لا يستخدم التطبيق أي أدوات تحليلات (Analytics) أو إعلانات (Ads SDKs) أو تقنيات تتبع.
+- **لا رفع للملفات:** لا يتم رفع ملفاتك الصوتية أو الصور أو مقاطع الفيديو أو المشاريع إلى أي خادم خارجي.
+
+### 3. الصلاحيات المستخدمة وسببها
+يستخدم التطبيق الحد الأدنى من الصلاحيات اللازمة لعمله فقط:
+- **الإنترنت (`INTERNET`):** لا يُستخدم في الخلفية؛ يُستخدم فقط عندما تطلب صراحةً فتح روابط التواصل مع المطور أو عرض سياسة الخصوصية عبر المتصفح، أو عند التحقق اليدوي من التحديثات في النسخ المباشرة (خارج المتاجر الرسمية).
+- **تخزين الوسائط (`WRITE_EXTERNAL_STORAGE` — لأندرويد 9 والأقدم فقط):** يُستخدم حصراً لحفظ الفيديوهات والصور المصغرة المصدّرة في معرض جهازك.
+- **منع سكون الشاشة (`WAKE_LOCK`):** يُستخدم فقط أثناء تصدير الفيديو لمنع انطفاء الشاشة وتوقّف عملية الريندر في منتصفها.
+
+### 4. الاحتفاظ بالبيانات وحذفها
+تبقى جميع المشاريع والملفات المستوردة والفيديوهات المصدّرة محلياً داخل مساحة التطبيق أو في معرض جهازك حسب اختيارك. يمكنك حذف أي مشروع أو تنظيف الملفات المؤقتة من داخل التطبيق، كما يؤدي إلغاء تثبيت التطبيق إلى حذف جميع بياناته المحلية نهائياً.
+
+### 5. التواصل مع المطور
+لأي استفسار أو طلب بخصوص الخصوصية، يمكنك التواصل عبر البريد الإلكتروني:  
+`yousefshaban1551@gmail.com`
+
+---
+
+## English Version
+
+**Last Updated:** December 4, 2026  
+**App Name:** Recitation Maker (صانع التلاوة)  
+**Package ID:** `com.recitationmaker.recitation_maker`
+
+### 1. Overview
+**Recitation Maker** respects your privacy completely. The app is designed to be **100% offline-first**—all audio syncing, Quranic verse layout, and video rendering happen locally on your device.
+
+### 2. Data Collection and Sharing
+- **No User Accounts:** No sign-up, login, or personal profile is required.
+- **No Analytics or Ads:** The app contains no analytics SDKs, advertising SDKs, or tracking technologies.
+- **No Server Uploads:** Your audio files, images, videos, and projects are never uploaded or transmitted to any server.
+
+### 3. Permissions Used
+The app requests only the minimal permissions required for its core features:
+- **`INTERNET`:** Used strictly when you explicitly tap a developer support link, open the online privacy policy, or manually check for updates in direct (non-store) APK builds.
+- **`WRITE_EXTERNAL_STORAGE` (Android 9 and older only):** Used solely to save exported recitation videos and thumbnails to your device gallery.
+- **`WAKE_LOCK`:** Used solely to keep the screen awake while rendering and exporting videos so the export is not interrupted.
+
+### 4. Data Retention and Deletion
+All projects, imported media, and temporary exports reside strictly on your device. You can delete individual projects or clear cached temporary files inside the app at any time, and uninstalling the app permanently removes all local app data.
+
+### 5. Developer Contact
+If you have any questions about this Privacy Policy, please contact:  
+`yousefshaban1551@gmail.com`
