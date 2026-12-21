@@ -165,7 +165,7 @@
       <h1>سياسة الخصوصية — صانع التلاوة (Recitation Maker)</h1>
       <p class="meta">
         آخر تحديث: 21 ديسمبر 2026 &nbsp;|&nbsp;
-        معرّف التطبيق: <code>com.recitationmaker.recitation_maker</code>
+        معرّف التطبيق: <code>com.recitationmaker.recitation_maker</code> / <code>com.recitationmaker.recitationMaker</code>
       </p>
     </header>
 
@@ -191,9 +191,9 @@
 
       <h3>3. الصلاحيات المستخدمة</h3>
       <ul>
-        <li><strong>الميكروفون (RECORD_AUDIO):</strong> يُستخدم فقط عند بدء تسجيل تلاوة جديدة داخل «الاستوديو الصوتي». تُحفظ التسجيلات وتُعالج محلياً على جهازك فقط ولا يتم رفعها أو بثها لأي خادم خارجي، ويمكن استخدام باقي ميزات التطبيق دون منح هذا الإذن.</li>
+        <li><strong>الميكروفون (Microphone / RECORD_AUDIO):</strong> يُستخدم فقط عند بدء تسجيل تلاوة جديدة داخل «الاستوديو الصوتي». تُحفظ التسجيلات وتُعالج محلياً على جهازك فقط ولا يتم رفعها أو بثها لأي خادم خارجي، ويمكن استخدام باقي ميزات التطبيق دون منح هذا الإذن.</li>
+        <li><strong>مكتبة الصور وتخزين الوسائط (Photos Library / WRITE_EXTERNAL_STORAGE):</strong> يُستخدم حصراً لاختيار صور وفيديوهات الخلفيات وصورة القارئ، وحفظ الفيديوهات والصور المصغرة المصدّرة داخل معرض الجهاز.</li>
         <li><strong>الإنترنت (INTERNET):</strong> يُستخدم فقط عندما يطلب المستخدم صراحةً فتح روابط التواصل مع المطور أو عرض سياسة الخصوصية، أو عند فحص التحديثات في النسخ المباشرة خارج المتاجر الرسمية.</li>
-        <li><strong>التخزين الخارجي (WRITE_EXTERNAL_STORAGE — أندرويد 9 والأقدم فقط):</strong> يُستخدم حصراً لحفظ الفيديوهات والصور المصغرة المصدّرة داخل معرض الجهاز.</li>
         <li><strong>منع سكون الشاشة (WAKE_LOCK):</strong> يُستخدم فقط أثناء عملية تصدير الفيديو لضمان عدم انطفاء الشاشة وتوقف التصيير.</li>
       </ul>
 
@@ -231,10 +231,10 @@
 
       <h3>3. Permissions Explained</h3>
       <ul>
-        <li><strong>RECORD_AUDIO (Microphone):</strong> Used solely when you explicitly start recording a recitation inside the Audio Studio. Recordings stay and are processed 100% locally on your device and are never uploaded or shared externally. Importing existing audio files works without microphone access.</li>
-        <li><strong>INTERNET:</strong> Used only when you explicitly open support/contact links, view this privacy policy online, or manually check for updates in direct (non-store) builds.</li>
-        <li><strong>WRITE_EXTERNAL_STORAGE (Android 9 and older only):</strong> Used solely to save exported videos and thumbnails to your device gallery.</li>
-        <li><strong>WAKE_LOCK:</strong> Used solely to keep the screen awake while rendering and exporting videos.</li>
+        <li><strong>Microphone (NSMicrophoneUsageDescription / RECORD_AUDIO):</strong> Used solely when you explicitly start recording a recitation inside the Audio Studio. Recordings stay and are processed 100% locally on your device and are never uploaded or shared externally. Importing existing audio files works without microphone access.</li>
+        <li><strong>Photo Library &amp; Media Storage (Photos Library on iOS / WRITE_EXTERNAL_STORAGE on Android 9 and older):</strong> Used solely to select custom background media and reciter avatars, and to save exported videos and thumbnails to your device gallery.</li>
+        <li><strong>Internet (INTERNET):</strong> Used only when you explicitly open support/contact links, view this privacy policy online, or manually check for updates in direct (non-store) builds.</li>
+        <li><strong>Screen Wake Lock (WAKE_LOCK):</strong> Used solely to keep the screen awake while rendering and exporting videos.</li>
       </ul>
 
       <h3>4. Data Deletion</h3>
@@ -250,7 +250,7 @@
     </section>
 
     <footer>
-      صانع التلاوة — Recitation Maker (com.recitationmaker.recitation_maker)
+      صانع التلاوة — Recitation Maker (com.recitationmaker.recitation_maker / com.recitationmaker.recitationMaker)
     </footer>
   </main>
 </body>
