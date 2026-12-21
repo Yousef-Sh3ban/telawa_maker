@@ -1,6 +1,6 @@
 # سياسة الخصوصية — صانع التلاوة (Recitation Maker)
 
-**آخر تحديث:** 4 ديسمبر 2026  
+**آخر تحديث:** 21 ديسمبر 2026  
 **اسم التطبيق:** صانع التلاوة (Recitation Maker)  
 **معرّف الحزمة (Package ID):** `com.recitationmaker.recitation_maker`
 
@@ -18,6 +18,7 @@
 
 ### 3. الصلاحيات المستخدمة وسببها
 يستخدم التطبيق الحد الأدنى من الصلاحيات اللازمة لعمله فقط:
+- **الميكروفون (`RECORD_AUDIO`):** يُستخدم فقط عندما تطلب صراحةً تسجيل تلاوة جديدة داخل «الاستوديو الصوتي». تُحفظ التسجيلات وتُعالج محلياً بنسبة 100% على جهازك ولا يتم رفعها أو بثها أو مشاركتها مع أي خادم أو طرف ثالث. يمكنك استخدام باقي ميزات التطبيق (استيراد الملفات الصوتية الجاهزة) دون منح هذا الإذن.
 - **الإنترنت (`INTERNET`):** لا يُستخدم في الخلفية؛ يُستخدم فقط عندما تطلب صراحةً فتح روابط التواصل مع المطور أو عرض سياسة الخصوصية عبر المتصفح، أو عند التحقق اليدوي من التحديثات في النسخ المباشرة (خارج المتاجر الرسمية).
 - **تخزين الوسائط (`WRITE_EXTERNAL_STORAGE` — لأندرويد 9 والأقدم فقط):** يُستخدم حصراً لحفظ الفيديوهات والصور المصغرة المصدّرة في معرض جهازك.
 - **منع سكون الشاشة (`WAKE_LOCK`):** يُستخدم فقط أثناء تصدير الفيديو لمنع انطفاء الشاشة وتوقّف عملية الريندر في منتصفها.
@@ -33,7 +34,7 @@
 
 ## English Version
 
-**Last Updated:** December 4, 2026  
+**Last Updated:** December 21, 2026  
 **App Name:** Recitation Maker (صانع التلاوة)  
 **Package ID:** `com.recitationmaker.recitation_maker`
 
@@ -47,6 +48,7 @@
 
 ### 3. Permissions Used
 The app requests only the minimal permissions required for its core features:
+- **`RECORD_AUDIO` (Microphone):** Used strictly when you explicitly start recording a recitation inside the Audio Studio. Recordings are saved and processed 100% locally on your device and are never uploaded, streamed, or shared with any server or third party. All other features (including importing existing audio files) work without granting microphone access.
 - **`INTERNET`:** Used strictly when you explicitly tap a developer support link, open the online privacy policy, or manually check for updates in direct (non-store) APK builds.
 - **`WRITE_EXTERNAL_STORAGE` (Android 9 and older only):** Used solely to save exported recitation videos and thumbnails to your device gallery.
 - **`WAKE_LOCK`:** Used solely to keep the screen awake while rendering and exporting videos so the export is not interrupted.
